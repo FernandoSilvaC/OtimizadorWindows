@@ -1,0 +1,5 @@
+PyQt5>=5.15.9
+psutil>=5.9.5
+qtawesome>=1.2.3
+GPUtil>=1.4.0
+pyinstaller>=6.0.0
